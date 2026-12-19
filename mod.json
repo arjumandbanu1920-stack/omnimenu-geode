@@ -1,0 +1,47 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091",
+    "android": "2.2091"
+  },
+  "id": "custom.omnimenu",
+  "name": "OmniMenu",
+  "version": "v1.0.0",
+  "developer": "Custom",
+  "description": "84-feature Geometry Dash mod menu with Edit Player gamemode switcher (Jade Lite co-op safe).",
+  "incompatibilities": {},
+  "dependencies": {
+    "geode.node-ids": {
+      "version": ">=1.24.0",
+      "importance": "recommended"
+    }
+  },
+  "settings": {
+    "show-pause-button": {
+      "name": "Show Pause Menu Button",
+      "description": "Adds OmniMenu and Edit Player buttons on pause.",
+      "type": "bool",
+      "default": true
+    },
+    "show-main-menu-button": {
+      "name": "Show Main Menu Button",
+      "description": "Adds OmniMenu button to main menu.",
+      "type": "bool",
+      "default": true
+    },
+    "show-hud-edit-button": {
+      "name": "Show In-Game Edit Player Button",
+      "description": "Shows quick Edit Player icon during play.",
+      "type": "bool",
+      "default": true
+    },
+    "coop-jade-safe": {
+      "name": "Co-op Mode (Jade Lite Safe)",
+      "description": "Avoids colliding with Jade Lite and other mod menus.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
